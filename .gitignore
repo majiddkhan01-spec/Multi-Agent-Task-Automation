@@ -1,0 +1,11 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+DOCUMENT_REQUIREMENTS_EXTRACT.txt
+*.server.log
+*.server.err.log
